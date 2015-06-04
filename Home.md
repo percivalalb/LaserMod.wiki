@@ -1,0 +1,4 @@
+# Welcome to the LaserMod wiki!
+The [LaserMod](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1293056) is a mod written by [ProPercivalalb](http://www.minecraftforum.net/members/ProPercivalalb) and [Webmilio](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1286858). It merges the new [LaserMod](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1293056)(written for Modjam 3) and the old [LaserMod](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1286858), and so it uses new assets created by [ProPercivalalb](http://www.minecraftforum.net/members/ProPercivalalb) for his mod during Modjam 3 and assets from the old [LaserMod](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1293056).
+
+This mod adds lasers to the game. You can upgrade the lasers (f.e the <i>damage upgrade</i>) and change their colors to any minecraft dye.
